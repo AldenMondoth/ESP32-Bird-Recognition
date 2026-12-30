@@ -1,0 +1,12 @@
+build/
+.cache
+dataset/
+.venv/
+build_clang/
+components/
+managed_components/
+dependencies.lock
+sdkconfig
+sdkconfig.old
+sdkconfig.bak*
+

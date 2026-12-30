@@ -1,0 +1,4 @@
+[submodule "components/esp-dl"]
+	path = components/esp-dl
+	url = https://github.com/espressif/esp-dl.git
+	branch = release/v3.2.1
